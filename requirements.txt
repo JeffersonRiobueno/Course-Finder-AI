@@ -1,0 +1,6 @@
+typer[all]
+exa-py
+openai
+python-dotenv
+rich
+pydantic
